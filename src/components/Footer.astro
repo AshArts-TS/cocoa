@@ -32,6 +32,12 @@ const linkGroups = [
   },
 ];
 
+// Hack Club's site-wide policies, in the bottom row on every page
+const legalLinks = [
+  { label: "Privacy & terms", href: "https://hackclub.com/privacy-and-terms" },
+  { label: "Fulfillment bounty", href: "https://forms.hackclub.com/bounty" },
+];
+
 // Stretched to the footer's width, so these are drawn wide and short
 const topEdge = wobblyEdge(1440, 24, 600);
 const divider = wobblyLine(polyline([2, 6], [998, 6]), 3, 601);
@@ -126,7 +132,20 @@ const creditLink =
       <p>
         © {year} Hack Club. Made with love by <a href="https://github.com/pixelglide" class={creditLink}>David</a> and <a href="https://www.instagram.com/renaik08/githu" class={creditLink}>Ren</a>
       </p>
-      <a href="#" class="font-semibold transition-colors hover:text-pastel-blue-300">Back to top ↑</a>
+      <ul class="flex flex-wrap items-center justify-center gap-x-[1.5em] gap-y-2 font-semibold">
+        {
+          legalLinks.map(({ label, href }) => (
+            <li>
+              <a href={href} class="transition-colors hover:text-pastel-blue-300 focus-visible:text-pastel-blue-300">
+                {label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a href="#" class="transition-colors hover:text-pastel-blue-300 focus-visible:text-pastel-blue-300">Back to top ↑</a>
+        </li>
+      </ul>
     </div>
   </div>
 </footer>
