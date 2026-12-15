@@ -40,6 +40,7 @@ import logo from "./logo.png";
 //   "./" path. Crop to 4:3 at ~1200px wide. Astro optimises it either way.
 //   See DESIGN.md → "The hand-drawn look" for photo sizing.
 import venuePhoto from "./venue.jpg";
+import codecraftersLogo from "./codecrafters.svg";
 
 // Past Hack Club events shown lower down — the same three as the main site. These are
 // shared across every city, so leave them as-is.
@@ -110,7 +111,9 @@ const event = {
   // ▶ TODO: your sponsors. Put each logo in this folder (a transparent PNG or SVG looks best),
   //   import it at the top with a "./" path, and add a row here. While this list is empty
   //   the section shows only the "Wanna sponsor us?" contact.
-  sponsors: [] as { name: string; href: string; logo: ImageMetadata }[],
+  sponsors: [
+    { name: "CodeCrafters", href: "https://codecrafters.io", logo: codecraftersLogo },
+  ] as { name: string; href: string; logo: ImageMetadata }[],
 
   // Where would-be sponsors get in touch. Shown in the sponsors section.
   sponsorEmail: "nyc@cocoa.hackclub.com",
