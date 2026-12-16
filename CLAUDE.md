@@ -14,7 +14,7 @@ in-person events across the US and Canada. A single-page Astro 7 site styled wit
 - `npm run schema`: print the live Airtable schema (read-only)
 
 The homepage map needs `AIRTABLE_TOKEN` and `AIRTABLE_BASE_ID` in `.env` (copy `.env.example`).
-These point at a **sanitized map base** that holds only public city names, not the main
+These point at a **sanitized map base** that holds only public city names and event page links, not the main
 "YSWS - Cocoa" base with applicants' details (see [AIRTABLE.md](AIRTABLE.md)).
 
 Both are **optional**: with no `.env` at all the site runs, builds and serves normally, and the
@@ -38,7 +38,7 @@ Use Node 24 (see `.nvmrc`). Astro needs Node ≥ 22.23.4.
   which sets `prerender = true`. The only server route is `src/pages/api/map-pins.json.ts`
 - `src/middleware.ts`: closes Astro's on-demand `/_image` endpoint in production (nothing uses it;
   the pages are prerendered). Leaving it open lets anyone make the server re-encode images
-- `src/lib/places.ts`: the cities with an approved event, for the map, read from the sanitized
+- `src/lib/places.ts`: the cities (and event page links) of approved events, for the map, read from the sanitized
   base through `src/lib/airtable.ts` (read-only) and geocoded by `src/lib/geocode.ts`
 - `src/lib/site.ts`: settings shared across pages, currently the sign-up link
   (`https://forms.hackclub.com/sign-up-for-cocoa`) that the homepage's email form, the footer and
