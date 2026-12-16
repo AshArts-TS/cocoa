@@ -40,10 +40,9 @@ Use Node 24 (see `.nvmrc`). Astro needs Node ≥ 22.23.4.
   the pages are prerendered). Leaving it open lets anyone make the server re-encode images
 - `src/lib/places.ts`: the cities with an approved event, for the map, read from the sanitized
   base through `src/lib/airtable.ts` (read-only) and geocoded by `src/lib/geocode.ts`
-- `src/lib/flags.ts`: switches for unfinished parts. `signupsOpen` greys out every sign-up
-  button and swaps it for a "signups opening soon" popup while it's `false`
-- `src/lib/site.ts`: settings shared across pages, currently the sign-up link every event page
-  points at. It's still a `REPLACE-ME` placeholder, so fill it in before flipping `signupsOpen`
+- `src/lib/site.ts`: settings shared across pages, currently the sign-up link
+  (`https://forms.hackclub.com/sign-up-for-cocoa`) that the homepage's email form, the footer and
+  every event page's `SignupButton` point at
 - The organizer platform is not part of this repo. It lives in its own repository
 - `src/components/`: `Card`, `Outline`, `WobblyImage`, `DrawnArrow`, `SiteWindow` (the hand-drawn look), `EventMap` (the
   hero map, with pins from `src/pages/api/map-pins.json.ts`) and `Footer`
