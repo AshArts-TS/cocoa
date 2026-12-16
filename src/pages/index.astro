@@ -22,6 +22,7 @@ import photoBuildingGroup from "../assets/photo-building-group.jpg";
 import scrapyard from "../assets/scrapyard.png";
 import daydream from "../assets/daydream.jpg";
 import campfire from "../assets/campfire.jpg";
+import haven from "../assets/haven.jpg";
 import SiteWindow from "../components/SiteWindow.astro";
 // Personal websites by Hack Clubbers, screenshotted and centred at 16:10
 import orpheusSticker from "../assets/new_assets/orpheus-sticker.png";
@@ -236,11 +237,11 @@ const events = [
     alt: "Teens holding up their new tote bags around a busy table of laptops at Campfire Belgrade",
   },
   {
-  name: "Haven",
-  href: "https://haven.hackclub.com",
-  text: "Global game jam with over 200 cities, with thousands of teens making games!"
-  photo: haven,
-  alt: "Teens coding in a room with rbg lighting and stickers with a couch."
+    name: "Haven",
+    href: "https://haven.hackclub.com",
+    text: "Global game jam with over 200 cities, with thousands of teens making games!",
+    photo: haven,
+    alt: "A crowded room of teens coding on laptops around tables of snacks and water bottles",
   },
 ];
 ---
@@ -515,7 +516,7 @@ const events = [
       </div>
 
       <ul
-        class="mx-auto mt-[6vh] grid max-w-md grid-cols-1 gap-[4vh] md:max-w-none md:grid-cols-3 md:gap-[3.5cqw] lg:mt-[4cqw] lg:w-[88%]"
+        class="mx-auto mt-[6vh] grid max-w-md grid-cols-1 gap-[4vh] md:max-w-none md:grid-cols-2 md:gap-[3.5cqw] lg:mt-[4cqw] lg:w-[88%] xl:grid-cols-4"
       >
         {
           events.map(({ name, href, text, photo, alt }, i) => (

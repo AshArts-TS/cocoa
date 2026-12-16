@@ -26,7 +26,6 @@ import WobblyImage from "../../components/WobblyImage.astro";
 import DrawnArrow from "../../components/DrawnArrow.astro";
 import EventMap from "../../components/EventMap.astro";
 import SignupButton from "../../components/SignupButton.astro";
-import SignupSoonModal from "../../components/SignupSoonModal.astro";
 import { cubic, polyline, wobblyLine, wobblyOutline } from "../../lib/wobble";
 // ▶ TODO (optional): logo.png in this folder is the standard Cocoa logo. Leave it as
 //   it is unless your event has its own version — if it does, overwrite logo.png,
@@ -69,9 +68,7 @@ const event = {
   time: "9:30 AM - 7:00 PM",
 
   // The sign-up link is shared across every event page — set once in
-  // src/lib/site.ts (signupUrl), not here. Whether the buttons are live or
-  // greyed out with an "opening soon" popup is the signupsOpen switch in
-  // src/lib/flags.ts.
+  // src/lib/site.ts (signupUrl), not here.
 
   // ▶ TODO: the venue. Leave `mapsUrl` as a Google Maps link so "Get directions" works.
   venue: {
@@ -653,8 +650,6 @@ const valances = [
     }
   </script>
 
-  {/* The "signups opening soon" popup the greyed sign-up button opens (renders nothing once sign-ups are open) */}
-  <SignupSoonModal />
 
   <Footer />
 </Layout>
